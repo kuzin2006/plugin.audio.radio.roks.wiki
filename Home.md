@@ -13,5 +13,5 @@ Compatible (tested) with Kodi versions:
 3. Locate downloaded zip file, press OK.
 4. Enjoy!
 
-See Screenshots page for more:
+See [Screenshots](https://github.com/kuzin2006/plugin.audio.radio.roks/wiki/Screenshots) page for more:
 ![](http://i.imgur.com/1O5iIBU.png)
