@@ -2,6 +2,10 @@
 
 This is the unofficial add-on for [Kodi Media Center](https://kodi.tv/about/), which adds the online radio channels from [Radio ROKS Ukraine](http://www.radioroks.ua/) to your media center.
 
+Compatible (tested) with Kodi versions:
+- v16 (Jarvis)
+- v17 (Krypton)
+
 ### Setup instructions:
 
 1. [Download add-on](https://github.com/kuzin2006/plugin.audio.radio.roks/archive/master.zip)
