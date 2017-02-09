@@ -7,6 +7,6 @@
 ### Setup instructions:
 
 1. Download file.
-2. Go to System -> Settings -> Add-ons -> Install from zip file
+2. In your Kodi: Go to System -> Settings -> Add-ons -> Install from zip file
 3. Locate downloaded zip file, press OK.
 
