@@ -9,7 +9,7 @@ Compatible (tested) with Kodi versions:
 
 ### Setup instructions:
 
-Addon is available in [Official Kodi Add-on Repository](http://addons.kodi.tv/show/plugin.audio.radio.roks/): go to Add0ons -> Music add-ons -> Radio Roks online
+Addon is available in [Official Kodi Add-on Repository](http://addons.kodi.tv/show/plugin.audio.radio.roks/): go to Add-ons -> Music add-ons -> Radio Roks online
 
 or install it from unofficial repository:
 
